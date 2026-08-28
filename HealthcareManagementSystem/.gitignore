@@ -1,0 +1,8 @@
+backend/HealthcareAPI/bin/
+backend/HealthcareAPI/obj/
+backend/HealthcareAPI/appsettings.Development.json
+frontend/node_modules/
+frontend/dist/
+.vs/
+.vscode/
+.DS_Store
